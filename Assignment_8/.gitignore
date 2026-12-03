@@ -1,0 +1,17 @@
+# Kernel module build artifacts
+*.ko
+*.o
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+*.order
+.*.cmd
+.tmp_versions/
+.cache.mk
+Module.markers
+modules.order
+Module.symvers
+
+# Compiled user-mode test program
+lab8_test
