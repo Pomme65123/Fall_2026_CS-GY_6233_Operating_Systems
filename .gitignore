@@ -3,12 +3,12 @@
 /Assignment_*/[Ss]creenshot*
 
 # Previously tracked screenshots in renamed assignment directories
-!/Assignment_1_Hello_World/Screenshot 2026-09-17 215824.png
-!/Assignment_2_System_Calls/images/
-/Assignment_2_System_Calls/images/*
-!/Assignment_2_System_Calls/images/output.png
-!/Assignment_2_System_Calls/images/strace_count.png
-!/Assignment_2_System_Calls/images/strace_output.png
-!/Assignment_3_Kernel_Module_Timing/images/
-/Assignment_3_Kernel_Module_Timing/images/*
-!/Assignment_3_Kernel_Module_Timing/images/Screenshot From 2026-10-05 18-08-15.png
+!/Assignment_01_Hello_World/Screenshot 2026-09-17 215824.png
+!/Assignment_02_System_Calls/images/
+/Assignment_02_System_Calls/images/*
+!/Assignment_02_System_Calls/images/output.png
+!/Assignment_02_System_Calls/images/strace_count.png
+!/Assignment_02_System_Calls/images/strace_output.png
+!/Assignment_03_Kernel_Module_Timing/images/
+/Assignment_03_Kernel_Module_Timing/images/*
+!/Assignment_03_Kernel_Module_Timing/images/Screenshot From 2026-10-05 18-08-15.png
